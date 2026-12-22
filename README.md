@@ -53,4 +53,4 @@ Este é um projeto não oficial, sem vínculo com a GameSir. Feito a partir de e
 
 ## Licença
 
-A definir.
+[MIT](LICENSE)
